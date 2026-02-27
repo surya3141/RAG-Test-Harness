@@ -1,0 +1,10 @@
+{
+  "name": "RAG Test Harness",
+  "short_name": "RTH",
+  "description": "Automated RAG evaluation and quality testing framework",
+  "icons": [],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#6366f1",
+  "background_color": "#0f172a"
+}

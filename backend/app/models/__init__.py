@@ -1,0 +1,31 @@
+from app.models.models import (
+    User,
+    TestSet,
+    TestCase,
+    Evaluation,
+    CaseResult,
+    QualityThreshold,
+    Alert,
+    TrendSnapshot,
+    UserRole,
+    EvaluationStatus,
+    QualityGateResult,
+    MetricType,
+    AlertSeverity,
+)
+
+__all__ = [
+    "User",
+    "TestSet",
+    "TestCase",
+    "Evaluation",
+    "CaseResult",
+    "QualityThreshold",
+    "Alert",
+    "TrendSnapshot",
+    "UserRole",
+    "EvaluationStatus",
+    "QualityGateResult",
+    "MetricType",
+    "AlertSeverity",
+]
